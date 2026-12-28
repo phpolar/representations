@@ -4,7 +4,6 @@
   "type": "library",
   "require": {
     "php-contrib/http-representation": "^1.0",
-    "php-common-enums/mime-type": "^1.0.0",
     "phpolar/serializers": "^1.0"
   },
   "require-dev": {

@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Phpolar\Http\Representations;
 
-use PhpCommonEnums\MimeType\Enumeration\MimeTypeEnum as MimeType;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\TestDox;
 use PHPUnit\Framework\Attributes\TestWith;
@@ -37,6 +36,6 @@ final class JsonRepresentationTest extends TestCase
 
         $result = $sut->getMimeType();
 
-        $this->assertSame(MimeType::ApplicationJson->value, $result);
+        $this->assertSame(MimeTypeEnum::ApplicationJson->value, $result);
     }
 }
